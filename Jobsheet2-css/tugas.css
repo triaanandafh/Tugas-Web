@@ -1,0 +1,59 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      display: flex;           /* Enable flexbox */
+      flex-direction: row;     /* Arrange items in a row */
+      gap: 20px;               /* Spacing between columns */
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+
+    .sidebar {
+      width: 20%;
+      padding: 15px;
+      background-color: #f0f0f0;
+    }
+
+    .content {
+      flex: 1; /* Take remaining space */
+      padding: 15px;
+      background-color: #fff;
+    }
+
+    .sidebar h3,
+    .content h2 {
+      margin-top: 0;
+    }
+
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      margin: 8px 0;
+    }
+
+    .sidebar ul li a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    .sidebar1 {
+  order: 1;             /* appear first */
+  background: lightblue;
+}
+
+.content {
+  order: 2;             /* appear second */
+  background: white;
+}
+
+.sidebar2 {
+  order: 3;             /* appear last */
+  background: lightgreen;
+}
