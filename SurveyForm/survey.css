@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    display: flex;
+    min-height: 100vh;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:linear-gradient(180deg,#f7f7ff 0%, #aeaeef 100%);
+}
+
+.card{
+    /* align-items: center; */
+    /* margin: auto; */
+    width: 50%;
+    box-shadow: 0 10px 30px rgba(60,60,90,0.08);
+    overflow: hidden;
+    border:1px solid rgba(90,80,160,0.06);
+    background: #ffffff;
+    margin: 90px 90px;
+    border-radius: 10px;
+}
+.card h1{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:600;
+    letter-spacing:0.2px;
+    text-align: center;
+}
+.card .form-card{
+    padding:18px 18px 24px;
+    align-items: center;
+    gap: 12px;
+}
+form .row{
+    display:flex;
+    gap:12px;
+    align-items:center;
+}
+label{
+    display:block;
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:8px;
+}
+
+.field { 
+    margin-bottom:14px; 
+}
+.two-up { 
+    display:flex; gap:12px; 
+}
+
+.field .input{
+    width:100%;
+    padding:10px 12px;
+    font-size:14px;
+    border:1px solid var(--input-border);
+    border-radius:10px;
+    background:#fff;
+    box-sizing:border-box;
+    outline:none;
+    transition:box-shadow .12s, border-color .12s;
+    border-color: rgba(92,72,220,0.9);
+    }
+
+input:focus, select:focus {
+    box-shadow: 0 4px 14px rgba(92,72,220,0.08);
+}
+
+.gender-row { 
+    display:flex; 
+    gap:12px; 
+    align-items:center; 
+    margin-top:6px; 
+}
+.gender-row label { 
+    display:inline-flex; 
+    align-items:center; 
+    gap:8px; 
+    margin-bottom:0; 
+    font-size:14px; 
+    color:#444; 
+}
+
+ .submit-wrap {
+      margin-top:18px;
+    }
+
+button{
+      width:100%;
+      padding:12px 10px;
+      border-radius:10px;
+      border:0;
+      background:linear-gradient(90deg, #7b6df2, #6a4fe0);
+      color:#fff;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 8px 20px rgba(106,79,224,0.18);
+    }
+
+ .small {
+      font-size:12px;
+      color:var(--muted);
+      margin-top:8px;
+
+    }
